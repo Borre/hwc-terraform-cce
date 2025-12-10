@@ -1,0 +1,37 @@
+# Copy this file to terraform.tfvars and update with your values
+# NEVER commit terraform.tfvars to version control
+
+# Required: Your Huawei Cloud credentials
+access_key = "your-access-key-here"
+secret_key = "your-secret-key-here"
+
+# Optional: Region
+region = "cn-north-4"
+
+# Optional: Cluster configuration
+cluster_name = "my-cce-cluster"
+cluster_flavor = "cce.s1.small"
+
+# Optional: Network configuration
+vpc_cidr = "192.168.0.0/16"
+subnet_cidr = "192.168.0.0/24"
+container_network_type = "overlay_l2"
+
+# Optional: EIP configuration
+create_eip = true
+eip_bandwidth_size = 8
+
+# Optional: Node configuration
+node_count = 3
+node_flavor = "s6.large.2"
+node_root_volume_size = 40
+node_data_volume_size = 100
+key_pair = ""  # Add your SSH key pair name if needed
+availability_zone = ""  # Leave empty to use default
+
+# Optional: Tags
+tags = {
+  Environment = "development"
+  Project = "terraform-cce"
+  Owner = "your-name"
+}
